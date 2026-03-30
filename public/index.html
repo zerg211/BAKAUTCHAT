@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Чат БАКАУТ</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="chat-page">
+      <div class="chat-card">
+        <div class="chat-header">
+  <div>
+    <h1>Чат-консультант БАКАУТ</h1>
+    <p>Задайте вопрос по товарам, доставке, оплате или подбору техники</p>
+  </div>
+  <button id="new-chat-button" class="new-chat-button" type="button">
+    Новый диалог
+  </button>
+</div>
+
+        <div id="messages" class="messages">
+          <div class="message assistant">
+            Здравствуйте! Я онлайн-консультант БАКАУТ. Чем могу помочь?
+          </div>
+        </div>
+
+        <form id="chat-form" class="chat-form">
+          <textarea
+            id="message-input"
+            placeholder="Напишите ваш вопрос..."
+            rows="3"
+          ></textarea>
+          <button type="submit" id="send-button">Отправить</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

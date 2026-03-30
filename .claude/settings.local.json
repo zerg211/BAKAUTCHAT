@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l c:/Projects/bakaut-chat/src/chat/*.ts)"
+    ]
+  }
+}

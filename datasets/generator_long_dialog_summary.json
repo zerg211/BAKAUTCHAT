@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-03-28T17:21:49.179Z",
+  "scenarios": 3,
+  "passed": 3,
+  "warnings": 0,
+  "failed": 0,
+  "averageScore100": 100,
+  "averageOverall20": 20,
+  "averageUnderstanding20": 20,
+  "averageLogic20": 20,
+  "averageContext20": 20,
+  "averageObjectionHandling20": 20,
+  "averageTechnicalTrust20": 20,
+  "averagePresentation20": 20,
+  "averageClosing20": 20,
+  "averageIdleFollowUp20": 20,
+  "topIssueCodes": []
+}

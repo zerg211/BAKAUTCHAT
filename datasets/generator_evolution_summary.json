@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-03-28T09:18:26.177Z",
+  "rounds": 124,
+  "failed": 0,
+  "warnings": 0,
+  "passed": 124,
+  "averageManualScore": 100,
+  "averageRubricScore": 100,
+  "averageRoutingScore": 100,
+  "averageDiscoveryScore": 100,
+  "averageContextScore": 100,
+  "averageObjectionScore": 100,
+  "averagePhrasingScore": 100,
+  "averageTrustScore": 100,
+  "averageClosingScore": 100,
+  "topIssueCodes": []
+}

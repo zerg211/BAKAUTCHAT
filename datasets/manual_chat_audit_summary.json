@@ -1,0 +1,9 @@
+{
+  "auditedAt": "2026-03-30T07:59:04.242Z",
+  "sessions": 14,
+  "passed": 9,
+  "warnings": 1,
+  "failed": 4,
+  "regressionCandidates": 11,
+  "trainingCandidatesForReview": 2
+}
